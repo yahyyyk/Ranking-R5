@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.packages/
+.DS_Store
+data/
+results/
+*.csv
+*.csv.gz
+*.npz
+*.npy
+*.parquet
+*.so
+*.zip
+submission-top10.txt
